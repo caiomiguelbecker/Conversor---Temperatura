@@ -1,0 +1,59 @@
+def c_para_f():
+    print("\n\nDigite um valor em Celsius para saber em fahrenheit.")
+    valor = float(input("Digite o valor de Celsius: "))
+    
+    F = (valor * 9) / 5 + 32
+
+    print("A conversão de Celsius para Fahreinhet: ", F)
+
+def f_para_c():
+    print("\n\nDigite um valor em fahrenheit para saber em Celsius.")
+    valor = float(input("Digite o valor de Fahrenheit: "))
+
+    C = ((valor - 32) * 5) / 9
+
+    print("A conversão de Fahreinhet para Celsius: ", C)
+
+def c_para_k():
+    print("\n\nDigite um valor em Celsius para saber em Kelvin.")
+    valor = float(input("Digite o valor de Celsius: "))
+    
+    K = valor + 273,15
+    
+    print("A conversão de Celsius para Kelvin: ", K)
+
+def k_para_c():
+    print("\n\nDigite um valor em Kelvin para saber em Celsius.")
+    valor = float(input("Digite o valor de Kelvin: "))
+    
+    C = valor - 273,15
+
+    print("A conversão de Kelvin para Celsius: ", C)
+
+def sair():
+    exit()
+
+
+while True:
+
+    print("\n\n=== MENU DE OPÇÕES ===")
+    print("1 - Calcular Celsius para Fahrenheit.")
+    print("2 - Calcular Fahrenheit para Celsius.")
+    print("3 - Calcular Celsius para Kelvin.")
+    print("4 - Calcular Kelvin para Celsius.")
+    print("5 - Sair")
+
+    opcao = input("Escolha uma opção: ")
+
+    match opcao:
+        
+        case "1":
+            c_para_f()
+        case "2":
+            f_para_c()
+        case "3":
+            c_para_k()
+        case "4":
+            k_para_c()    
+        case "5":
+            sair()
