@@ -18,7 +18,7 @@ def c_para_k():
     print("\n\nDigite um valor em Celsius para saber em Kelvin.")
     valor = float(input("Digite o valor de Celsius: "))
     
-    K = valor + 273,15
+    K = valor + 273.15
     
     print("A conversão de Celsius para Kelvin: ", K)
 
@@ -26,7 +26,7 @@ def k_para_c():
     print("\n\nDigite um valor em Kelvin para saber em Celsius.")
     valor = float(input("Digite o valor de Kelvin: "))
     
-    C = valor - 273,15
+    C = valor - 273.15
 
     print("A conversão de Kelvin para Celsius: ", C)
 
@@ -34,7 +34,7 @@ def f_para_k():
     print("\n\nDigite um valor em Fahrenheit para saber em Kelvin.")
     valor = float(input("Digite o valor de Fahrenheit: "))
     
-    K = (valor - 32) * 5/9 + 273,15
+    K = (valor - 32) * 5/9 + 273.15
 
     print("A conversão de Fahrenheit para Kelvin: ", K)
 
