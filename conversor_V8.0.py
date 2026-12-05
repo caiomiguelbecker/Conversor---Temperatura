@@ -98,7 +98,7 @@ def c_para_r():
     print("\n\nDigite um valor em Celsius para saber em Réaumur.")
     valor = float(input("Digite o valor de Celsius: "))
     
-    R = valor * 0,8
+    R = valor * 0.8
     
     print("A conversão de Celsius para Réaumur: ", R)
 
@@ -106,7 +106,7 @@ def r_para_c():
     print("\n\nDigite um valor em Réaumur para saber em Celsius.")
     valor = float(input("Digite o valor de Réaumur: "))
     
-    C = valor * 1,25
+    C = valor * 1.25
     
     print("A conversão de Réaumur para Celsius: ", C)
 
